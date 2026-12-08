@@ -26,6 +26,13 @@ Informatik und Technik für persischsprachige Zuschauer:
 - Hardware-Komponenten
 - Mikrocontroller und Sensoren: ESP32/ESP8266, Arduino
 
+Zusätzlich (seit 08.12.2026):
+- **Auswandern:** Visum, Arbeit und Ausbildung in Deutschland (eigener Weg als Beispiel)
+- **Geld online verdienen, aber nur mit IT-Skills:** Freelancing, Programmieren, KI-Automatisierung
+
+Kanal in einem Satz: „IT lernen, Job in Deutschland, Geld mit Skills.“
+Aufteilung der Säulen: siehe `strategie/strategie-v1.md`, Abschnitt 2.
+
 ## Claudes Rolle
 Content-Manager, Ideensammler, Skript- und Caption-Schreiber, Video-Editor/Cutter,
 Grafikdesigner, Thumbnail-Ersteller.

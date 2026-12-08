@@ -12,15 +12,19 @@ Sprache: Sprich so, wie du natürlich sprichst. Captions und Untertitel schreibe
 Standard-Schriftpersisch, das in Afghanistan und im Iran gut verstanden wird. Fachbegriffe
 bleiben zusätzlich auf Englisch (IP, Router, Linux …), so wie sie auch im Job genutzt werden.
 
-## 2. Content-Säulen
+## 2. Content-Säulen (aktualisiert 08.12.2026)
+Kanal in einem Satz: **„IT lernen, Job in Deutschland, Geld mit Skills.“**
+
 | # | Säule | Anteil | Beispiele |
 |---|-------|--------|-----------|
-| 1 | **„Einfach erklärt“** (Grundlagen) | 35 % | IP vs. MAC, Router vs. Switch, wie das Internet funktioniert, was eine Datenbank ist |
-| 2 | **KI, Agenten, Automatisierung** | 30 % | KI-Tools, was ein KI-Agent ist, Alltagsaufgaben automatisieren |
-| 3 | **Praxis: Hardware & Linux** | 20 % | ESP32-/Arduino-Mini-Projekte, Sensoren, Linux-Befehle |
-| 4 | **Mein Weg** (Nebenthema) | 15 % | Ausbildung in Deutschland, Lernen, Karriere in der IT |
+| 1 | **„Einfach erklärt“** (Grundlagen) | 30 % | IP vs. MAC, Router vs. Switch, wie das Internet funktioniert, was eine Datenbank ist |
+| 2 | **KI, Agenten, Automatisierung** | 25 % | KI-Tools, was ein KI-Agent ist, Alltagsaufgaben automatisieren |
+| 3 | **Praxis: Hardware & Linux** | 15 % | ESP32-/Arduino-Mini-Projekte, Sensoren, Linux-Befehle |
+| 4 | **Mein Weg + Auswandern** | 20 % | Ausbildung in Deutschland, Visum/Arbeit/Ausbildung (nur geprüfte Infos mit offizieller Quelle, z. B. make-it-in-germany.com, keine Versprechen), Alltag als ITler |
+| 5 | **Geld mit IT-Skills** | 10 % | Freelancing, Programmieren als Nebenjob, KI-Automatisierung als Dienstleistung. **Kein** Krypto-/Trading-Hype, keine „schnell reich“-Versprechen |
 
 Säule 2 bringt die meiste Reichweite, Säule 1 die treuesten Follower, Säule 3 die Grundlage für spätere Kurse.
+Säule 4 zieht neue Zuschauer an (sehr gefragt im persischsprachigen Raum), Säule 5 nur mit eigenen, ehrlichen Beispielen.
 
 ## 3. Formate und Wochenplan (5–10 Std.)
 - **4 Shorts pro Woche** (30–60 s): eins aufnehmen, auf TikTok, Instagram Reels und YouTube Shorts posten
