@@ -13,18 +13,18 @@ Standard-Schriftpersisch, das in Afghanistan und im Iran gut verstanden wird. Fa
 bleiben zusätzlich auf Englisch (IP, Router, Linux …), so wie sie auch im Job genutzt werden.
 
 ## 2. Content-Säulen (aktualisiert 08.12.2026)
-Kanal in einem Satz: **„IT lernen, Job in Deutschland, Geld mit Skills.“**
+Kanal in einem Satz: **„IT lernen, Leben in Deutschland verstehen, Geld mit Skills.“**
 
 | # | Säule | Anteil | Beispiele |
 |---|-------|--------|-----------|
-| 1 | **„Einfach erklärt“** (Grundlagen) | 30 % | IP vs. MAC, Router vs. Switch, wie das Internet funktioniert, was eine Datenbank ist |
-| 2 | **KI, Agenten, Automatisierung** | 25 % | KI-Tools, was ein KI-Agent ist, Alltagsaufgaben automatisieren |
+| 1 | **„Einfach erklärt“** (Grundlagen) | 25 % | IP vs. MAC, Router vs. Switch, wie das Internet funktioniert, was eine Datenbank ist |
+| 2 | **KI, Agenten, Automatisierung** | 20 % | KI-Tools, was ein KI-Agent ist, Alltagsaufgaben automatisieren |
 | 3 | **Praxis: Hardware & Linux** | 15 % | ESP32-/Arduino-Mini-Projekte, Sensoren, Linux-Befehle |
-| 4 | **Mein Weg + Auswandern** | 20 % | Ausbildung in Deutschland, Visum/Arbeit/Ausbildung (nur geprüfte Infos mit offizieller Quelle, z. B. make-it-in-germany.com, keine Versprechen), Alltag als ITler |
+| 4 | **Deutschland-Guide** (Mein Weg, Auswandern, Leben in DE) | 30 % | Eigene Ausbildung als Beispiel; Visum, Arbeit, Ausbildung; Versicherungen (Kranken-, Haftpflicht-, Hausrat-, Kfz-Versicherung); Verträge (Handy, Miete, Arbeitsvertrag, Kündigung); Behörden und Briefe. Regeln: nur geprüfte Infos mit offizieller Quelle (make-it-in-germany.com, Verbraucherzentrale, Behörden-Seiten), immer der Hinweis „allgemeine Info, keine Rechts- oder Versicherungsberatung“, keine Versprechen |
 | 5 | **Geld mit IT-Skills** | 10 % | Freelancing, Programmieren als Nebenjob, KI-Automatisierung als Dienstleistung. **Kein** Krypto-/Trading-Hype, keine „schnell reich“-Versprechen |
 
 Säule 2 bringt die meiste Reichweite, Säule 1 die treuesten Follower, Säule 3 die Grundlage für spätere Kurse.
-Säule 4 zieht neue Zuschauer an (sehr gefragt im persischsprachigen Raum), Säule 5 nur mit eigenen, ehrlichen Beispielen.
+Säule 4 zieht neue Zuschauer an (sehr gefragt bei Persischsprachigen in Deutschland und bei allen, die herkommen wollen); daraus kann später ein eigenes Produkt werden, z. B. ein „Deutschland-Starter“-Guide, Säule 5 nur mit eigenen, ehrlichen Beispielen.
 
 ## 3. Formate und Wochenplan (5–10 Std.)
 - **4 Shorts pro Woche** (30–60 s): eins aufnehmen, auf TikTok, Instagram Reels und YouTube Shorts posten

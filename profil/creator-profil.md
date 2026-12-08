@@ -28,9 +28,10 @@ Informatik und Technik für persischsprachige Zuschauer:
 
 Zusätzlich (seit 08.12.2026):
 - **Auswandern:** Visum, Arbeit und Ausbildung in Deutschland (eigener Weg als Beispiel)
+- **Leben in Deutschland erklärt:** Versicherungen, Verträge, Behörden, auf Persisch
 - **Geld online verdienen, aber nur mit IT-Skills:** Freelancing, Programmieren, KI-Automatisierung
 
-Kanal in einem Satz: „IT lernen, Job in Deutschland, Geld mit Skills.“
+Kanal in einem Satz: „IT lernen, Leben in Deutschland verstehen, Geld mit Skills.“
 Aufteilung der Säulen: siehe `strategie/strategie-v1.md`, Abschnitt 2.
 
 ## Claudes Rolle
